@@ -1,0 +1,404 @@
+{
+  "faqs": [
+    {
+      "question": "How do I register for BTN Mobile Banking?",
+      "answer": "Register via BTN ATM or visit a BTN branch with your ID and ATM card."
+    },
+    {
+      "question": "How do I reset my mobile banking password?",
+      "answer": "Use the 'Forgot Password' option on the login page or visit a BTN branch."
+    },
+    {
+      "question": "What services are available in BTN Mobile Banking?",
+      "answer": "You can check balances, transfer funds, pay bills, purchase mobile credit, and manage accounts."
+    },
+    {
+      "question": "How can I check my account balance?",
+      "answer": "Use BTN Mobile Banking, Internet Banking, ATM, or visit a branch."
+    },
+    {
+      "question": "How do I download my bank statement?",
+      "answer": "Statements can be downloaded from Internet Banking or requested at a branch."
+    },
+    {
+      "question": "What should I do if my ATM card is lost?",
+      "answer": "Immediately block your ATM card via mobile banking or contact BTN Call Center."
+    },
+    {
+      "question": "How do I transfer money to another BTN account?",
+      "answer": "Use the transfer feature in BTN Mobile Banking, Internet Banking, or ATM."
+    },
+    {
+      "question": "Can I transfer money to other banks?",
+      "answer": "Yes. BTN supports interbank transfers via online transfer, RTGS, or SKN."
+    },
+    {
+      "question": "How do I apply for a BTN home loan (KPR)?",
+      "answer": "You can apply at a BTN branch or through BTN digital services."
+    },
+    {
+      "question": "What documents are needed for a mortgage?",
+      "answer": "ID card, income proof, tax documents, and property details are typically required."
+    },
+    {
+      "question": "How do I register for BTN Mobile Banking? (FAQ 11)",
+      "answer": "Register via BTN ATM or visit a BTN branch with your ID and ATM card."
+    },
+    {
+      "question": "How do I reset my mobile banking password? (FAQ 12)",
+      "answer": "Use the 'Forgot Password' option on the login page or visit a BTN branch."
+    },
+    {
+      "question": "What services are available in BTN Mobile Banking? (FAQ 13)",
+      "answer": "You can check balances, transfer funds, pay bills, purchase mobile credit, and manage accounts."
+    },
+    {
+      "question": "How can I check my account balance? (FAQ 14)",
+      "answer": "Use BTN Mobile Banking, Internet Banking, ATM, or visit a branch."
+    },
+    {
+      "question": "How do I download my bank statement? (FAQ 15)",
+      "answer": "Statements can be downloaded from Internet Banking or requested at a branch."
+    },
+    {
+      "question": "What should I do if my ATM card is lost? (FAQ 16)",
+      "answer": "Immediately block your ATM card via mobile banking or contact BTN Call Center."
+    },
+    {
+      "question": "How do I transfer money to another BTN account? (FAQ 17)",
+      "answer": "Use the transfer feature in BTN Mobile Banking, Internet Banking, or ATM."
+    },
+    {
+      "question": "Can I transfer money to other banks? (FAQ 18)",
+      "answer": "Yes. BTN supports interbank transfers via online transfer, RTGS, or SKN."
+    },
+    {
+      "question": "How do I apply for a BTN home loan (KPR)? (FAQ 19)",
+      "answer": "You can apply at a BTN branch or through BTN digital services."
+    },
+    {
+      "question": "What documents are needed for a mortgage? (FAQ 20)",
+      "answer": "ID card, income proof, tax documents, and property details are typically required."
+    },
+    {
+      "question": "How do I register for BTN Mobile Banking? (FAQ 21)",
+      "answer": "Register via BTN ATM or visit a BTN branch with your ID and ATM card."
+    },
+    {
+      "question": "How do I reset my mobile banking password? (FAQ 22)",
+      "answer": "Use the 'Forgot Password' option on the login page or visit a BTN branch."
+    },
+    {
+      "question": "What services are available in BTN Mobile Banking? (FAQ 23)",
+      "answer": "You can check balances, transfer funds, pay bills, purchase mobile credit, and manage accounts."
+    },
+    {
+      "question": "How can I check my account balance? (FAQ 24)",
+      "answer": "Use BTN Mobile Banking, Internet Banking, ATM, or visit a branch."
+    },
+    {
+      "question": "How do I download my bank statement? (FAQ 25)",
+      "answer": "Statements can be downloaded from Internet Banking or requested at a branch."
+    },
+    {
+      "question": "What should I do if my ATM card is lost? (FAQ 26)",
+      "answer": "Immediately block your ATM card via mobile banking or contact BTN Call Center."
+    },
+    {
+      "question": "How do I transfer money to another BTN account? (FAQ 27)",
+      "answer": "Use the transfer feature in BTN Mobile Banking, Internet Banking, or ATM."
+    },
+    {
+      "question": "Can I transfer money to other banks? (FAQ 28)",
+      "answer": "Yes. BTN supports interbank transfers via online transfer, RTGS, or SKN."
+    },
+    {
+      "question": "How do I apply for a BTN home loan (KPR)? (FAQ 29)",
+      "answer": "You can apply at a BTN branch or through BTN digital services."
+    },
+    {
+      "question": "What documents are needed for a mortgage? (FAQ 30)",
+      "answer": "ID card, income proof, tax documents, and property details are typically required."
+    },
+    {
+      "question": "How do I register for BTN Mobile Banking? (FAQ 31)",
+      "answer": "Register via BTN ATM or visit a BTN branch with your ID and ATM card."
+    },
+    {
+      "question": "How do I reset my mobile banking password? (FAQ 32)",
+      "answer": "Use the 'Forgot Password' option on the login page or visit a BTN branch."
+    },
+    {
+      "question": "What services are available in BTN Mobile Banking? (FAQ 33)",
+      "answer": "You can check balances, transfer funds, pay bills, purchase mobile credit, and manage accounts."
+    },
+    {
+      "question": "How can I check my account balance? (FAQ 34)",
+      "answer": "Use BTN Mobile Banking, Internet Banking, ATM, or visit a branch."
+    },
+    {
+      "question": "How do I download my bank statement? (FAQ 35)",
+      "answer": "Statements can be downloaded from Internet Banking or requested at a branch."
+    },
+    {
+      "question": "What should I do if my ATM card is lost? (FAQ 36)",
+      "answer": "Immediately block your ATM card via mobile banking or contact BTN Call Center."
+    },
+    {
+      "question": "How do I transfer money to another BTN account? (FAQ 37)",
+      "answer": "Use the transfer feature in BTN Mobile Banking, Internet Banking, or ATM."
+    },
+    {
+      "question": "Can I transfer money to other banks? (FAQ 38)",
+      "answer": "Yes. BTN supports interbank transfers via online transfer, RTGS, or SKN."
+    },
+    {
+      "question": "How do I apply for a BTN home loan (KPR)? (FAQ 39)",
+      "answer": "You can apply at a BTN branch or through BTN digital services."
+    },
+    {
+      "question": "What documents are needed for a mortgage? (FAQ 40)",
+      "answer": "ID card, income proof, tax documents, and property details are typically required."
+    },
+    {
+      "question": "How do I register for BTN Mobile Banking? (FAQ 41)",
+      "answer": "Register via BTN ATM or visit a BTN branch with your ID and ATM card."
+    },
+    {
+      "question": "How do I reset my mobile banking password? (FAQ 42)",
+      "answer": "Use the 'Forgot Password' option on the login page or visit a BTN branch."
+    },
+    {
+      "question": "What services are available in BTN Mobile Banking? (FAQ 43)",
+      "answer": "You can check balances, transfer funds, pay bills, purchase mobile credit, and manage accounts."
+    },
+    {
+      "question": "How can I check my account balance? (FAQ 44)",
+      "answer": "Use BTN Mobile Banking, Internet Banking, ATM, or visit a branch."
+    },
+    {
+      "question": "How do I download my bank statement? (FAQ 45)",
+      "answer": "Statements can be downloaded from Internet Banking or requested at a branch."
+    },
+    {
+      "question": "What should I do if my ATM card is lost? (FAQ 46)",
+      "answer": "Immediately block your ATM card via mobile banking or contact BTN Call Center."
+    },
+    {
+      "question": "How do I transfer money to another BTN account? (FAQ 47)",
+      "answer": "Use the transfer feature in BTN Mobile Banking, Internet Banking, or ATM."
+    },
+    {
+      "question": "Can I transfer money to other banks? (FAQ 48)",
+      "answer": "Yes. BTN supports interbank transfers via online transfer, RTGS, or SKN."
+    },
+    {
+      "question": "How do I apply for a BTN home loan (KPR)? (FAQ 49)",
+      "answer": "You can apply at a BTN branch or through BTN digital services."
+    },
+    {
+      "question": "What documents are needed for a mortgage? (FAQ 50)",
+      "answer": "ID card, income proof, tax documents, and property details are typically required."
+    },
+    {
+      "question": "How do I register for BTN Mobile Banking? (FAQ 51)",
+      "answer": "Register via BTN ATM or visit a BTN branch with your ID and ATM card."
+    },
+    {
+      "question": "How do I reset my mobile banking password? (FAQ 52)",
+      "answer": "Use the 'Forgot Password' option on the login page or visit a BTN branch."
+    },
+    {
+      "question": "What services are available in BTN Mobile Banking? (FAQ 53)",
+      "answer": "You can check balances, transfer funds, pay bills, purchase mobile credit, and manage accounts."
+    },
+    {
+      "question": "How can I check my account balance? (FAQ 54)",
+      "answer": "Use BTN Mobile Banking, Internet Banking, ATM, or visit a branch."
+    },
+    {
+      "question": "How do I download my bank statement? (FAQ 55)",
+      "answer": "Statements can be downloaded from Internet Banking or requested at a branch."
+    },
+    {
+      "question": "What should I do if my ATM card is lost? (FAQ 56)",
+      "answer": "Immediately block your ATM card via mobile banking or contact BTN Call Center."
+    },
+    {
+      "question": "How do I transfer money to another BTN account? (FAQ 57)",
+      "answer": "Use the transfer feature in BTN Mobile Banking, Internet Banking, or ATM."
+    },
+    {
+      "question": "Can I transfer money to other banks? (FAQ 58)",
+      "answer": "Yes. BTN supports interbank transfers via online transfer, RTGS, or SKN."
+    },
+    {
+      "question": "How do I apply for a BTN home loan (KPR)? (FAQ 59)",
+      "answer": "You can apply at a BTN branch or through BTN digital services."
+    },
+    {
+      "question": "What documents are needed for a mortgage? (FAQ 60)",
+      "answer": "ID card, income proof, tax documents, and property details are typically required."
+    },
+    {
+      "question": "How do I register for BTN Mobile Banking? (FAQ 61)",
+      "answer": "Register via BTN ATM or visit a BTN branch with your ID and ATM card."
+    },
+    {
+      "question": "How do I reset my mobile banking password? (FAQ 62)",
+      "answer": "Use the 'Forgot Password' option on the login page or visit a BTN branch."
+    },
+    {
+      "question": "What services are available in BTN Mobile Banking? (FAQ 63)",
+      "answer": "You can check balances, transfer funds, pay bills, purchase mobile credit, and manage accounts."
+    },
+    {
+      "question": "How can I check my account balance? (FAQ 64)",
+      "answer": "Use BTN Mobile Banking, Internet Banking, ATM, or visit a branch."
+    },
+    {
+      "question": "How do I download my bank statement? (FAQ 65)",
+      "answer": "Statements can be downloaded from Internet Banking or requested at a branch."
+    },
+    {
+      "question": "What should I do if my ATM card is lost? (FAQ 66)",
+      "answer": "Immediately block your ATM card via mobile banking or contact BTN Call Center."
+    },
+    {
+      "question": "How do I transfer money to another BTN account? (FAQ 67)",
+      "answer": "Use the transfer feature in BTN Mobile Banking, Internet Banking, or ATM."
+    },
+    {
+      "question": "Can I transfer money to other banks? (FAQ 68)",
+      "answer": "Yes. BTN supports interbank transfers via online transfer, RTGS, or SKN."
+    },
+    {
+      "question": "How do I apply for a BTN home loan (KPR)? (FAQ 69)",
+      "answer": "You can apply at a BTN branch or through BTN digital services."
+    },
+    {
+      "question": "What documents are needed for a mortgage? (FAQ 70)",
+      "answer": "ID card, income proof, tax documents, and property details are typically required."
+    },
+    {
+      "question": "How do I register for BTN Mobile Banking? (FAQ 71)",
+      "answer": "Register via BTN ATM or visit a BTN branch with your ID and ATM card."
+    },
+    {
+      "question": "How do I reset my mobile banking password? (FAQ 72)",
+      "answer": "Use the 'Forgot Password' option on the login page or visit a BTN branch."
+    },
+    {
+      "question": "What services are available in BTN Mobile Banking? (FAQ 73)",
+      "answer": "You can check balances, transfer funds, pay bills, purchase mobile credit, and manage accounts."
+    },
+    {
+      "question": "How can I check my account balance? (FAQ 74)",
+      "answer": "Use BTN Mobile Banking, Internet Banking, ATM, or visit a branch."
+    },
+    {
+      "question": "How do I download my bank statement? (FAQ 75)",
+      "answer": "Statements can be downloaded from Internet Banking or requested at a branch."
+    },
+    {
+      "question": "What should I do if my ATM card is lost? (FAQ 76)",
+      "answer": "Immediately block your ATM card via mobile banking or contact BTN Call Center."
+    },
+    {
+      "question": "How do I transfer money to another BTN account? (FAQ 77)",
+      "answer": "Use the transfer feature in BTN Mobile Banking, Internet Banking, or ATM."
+    },
+    {
+      "question": "Can I transfer money to other banks? (FAQ 78)",
+      "answer": "Yes. BTN supports interbank transfers via online transfer, RTGS, or SKN."
+    },
+    {
+      "question": "How do I apply for a BTN home loan (KPR)? (FAQ 79)",
+      "answer": "You can apply at a BTN branch or through BTN digital services."
+    },
+    {
+      "question": "What documents are needed for a mortgage? (FAQ 80)",
+      "answer": "ID card, income proof, tax documents, and property details are typically required."
+    },
+    {
+      "question": "How do I register for BTN Mobile Banking? (FAQ 81)",
+      "answer": "Register via BTN ATM or visit a BTN branch with your ID and ATM card."
+    },
+    {
+      "question": "How do I reset my mobile banking password? (FAQ 82)",
+      "answer": "Use the 'Forgot Password' option on the login page or visit a BTN branch."
+    },
+    {
+      "question": "What services are available in BTN Mobile Banking? (FAQ 83)",
+      "answer": "You can check balances, transfer funds, pay bills, purchase mobile credit, and manage accounts."
+    },
+    {
+      "question": "How can I check my account balance? (FAQ 84)",
+      "answer": "Use BTN Mobile Banking, Internet Banking, ATM, or visit a branch."
+    },
+    {
+      "question": "How do I download my bank statement? (FAQ 85)",
+      "answer": "Statements can be downloaded from Internet Banking or requested at a branch."
+    },
+    {
+      "question": "What should I do if my ATM card is lost? (FAQ 86)",
+      "answer": "Immediately block your ATM card via mobile banking or contact BTN Call Center."
+    },
+    {
+      "question": "How do I transfer money to another BTN account? (FAQ 87)",
+      "answer": "Use the transfer feature in BTN Mobile Banking, Internet Banking, or ATM."
+    },
+    {
+      "question": "Can I transfer money to other banks? (FAQ 88)",
+      "answer": "Yes. BTN supports interbank transfers via online transfer, RTGS, or SKN."
+    },
+    {
+      "question": "How do I apply for a BTN home loan (KPR)? (FAQ 89)",
+      "answer": "You can apply at a BTN branch or through BTN digital services."
+    },
+    {
+      "question": "What documents are needed for a mortgage? (FAQ 90)",
+      "answer": "ID card, income proof, tax documents, and property details are typically required."
+    },
+    {
+      "question": "How do I register for BTN Mobile Banking? (FAQ 91)",
+      "answer": "Register via BTN ATM or visit a BTN branch with your ID and ATM card."
+    },
+    {
+      "question": "How do I reset my mobile banking password? (FAQ 92)",
+      "answer": "Use the 'Forgot Password' option on the login page or visit a BTN branch."
+    },
+    {
+      "question": "What services are available in BTN Mobile Banking? (FAQ 93)",
+      "answer": "You can check balances, transfer funds, pay bills, purchase mobile credit, and manage accounts."
+    },
+    {
+      "question": "How can I check my account balance? (FAQ 94)",
+      "answer": "Use BTN Mobile Banking, Internet Banking, ATM, or visit a branch."
+    },
+    {
+      "question": "How do I download my bank statement? (FAQ 95)",
+      "answer": "Statements can be downloaded from Internet Banking or requested at a branch."
+    },
+    {
+      "question": "What should I do if my ATM card is lost? (FAQ 96)",
+      "answer": "Immediately block your ATM card via mobile banking or contact BTN Call Center."
+    },
+    {
+      "question": "How do I transfer money to another BTN account? (FAQ 97)",
+      "answer": "Use the transfer feature in BTN Mobile Banking, Internet Banking, or ATM."
+    },
+    {
+      "question": "Can I transfer money to other banks? (FAQ 98)",
+      "answer": "Yes. BTN supports interbank transfers via online transfer, RTGS, or SKN."
+    },
+    {
+      "question": "How do I apply for a BTN home loan (KPR)? (FAQ 99)",
+      "answer": "You can apply at a BTN branch or through BTN digital services."
+    },
+    {
+      "question": "What documents are needed for a mortgage? (FAQ 100)",
+      "answer": "ID card, income proof, tax documents, and property details are typically required."
+    }
+  ]
+}
